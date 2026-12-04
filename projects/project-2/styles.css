@@ -1,0 +1,79 @@
+main {
+    background-color: rgb(229, 206, 206);
+    color: rgb(21, 13, 13);
+    padding: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+header,
+nav{
+    text-align: center;
+    margin: -20px 0px 20px 0px;
+}
+
+a {
+    padding: 10px;
+}
+
+h2{
+    margin: 0 0 -10px 0px;
+}
+
+section {
+    border: 2px solid rgb(101, 71, 71);
+    padding: 10px;
+}
+
+ul {
+    margin-left: -30px;
+}
+
+#camp-column,
+.camp-role {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+    font-size: clamp(0.8rem, 1vw, 1rem);
+}
+.image {
+    max-width: 100%;
+    height: auto;
+}
+
+.camp-map {
+    grid-column: 1 / -1;
+    width: 90%;
+    max-width: 1000px;
+    margin: 3rem auto;
+}
+.camp-map iframe {
+    display: block;
+    border-radius: 8px;
+}
+
+
+#column {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+@media (max-width: 900px) {
+    #column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .camp-role {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+    #camp-column {
+        display: block;
+    }
+}
+
