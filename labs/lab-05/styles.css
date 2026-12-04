@@ -1,0 +1,51 @@
+.Title {
+    color: darkblue;
+    font-size: 30px;
+}
+
+body {
+    background-color: rgb(206, 224, 231);
+    font-family: Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+p {
+    font-family: "Arial", Times, serif;
+}
+
+h1 {
+    font-family: 'Comic Sans MS', Times, serif;
+}
+
+.Title {
+    height: 30px;
+    padding: 10px;
+    border: 5px dashed gray;
+    margin: auto;
+    text-align: center
+}
+
+#collect {
+    padding: 1%;
+    border: 5px solid violet;
+}
+
+.list {
+    padding: 10px;
+    background-color: rgb(206, 244, 251);
+}
+
+nav {
+    box-sizing: border-box;
+    padding: 0px 5px;
+    display: inline-block;
+}
+
+.column {
+    box-sizing: border-box;
+    display: inline-block;
+    width: 48%;
+}
+
+footer {
+    margin: -50px 0px;
+}

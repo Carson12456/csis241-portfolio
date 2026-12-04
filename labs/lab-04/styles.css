@@ -1,0 +1,31 @@
+
+#special {
+    color: purple;
+}
+
+.Title {
+    color: darkblue;
+    font-size: 30px;
+}
+
+body {
+    background-color: rgb(206, 224, 231);
+    font-family: Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+p {
+    font-family: "Arial", Times, serif;
+    line-height: 3;
+}
+
+h1 {
+    font-family: 'Comic Sans MS', Times, serif;
+}
+
+h4 {
+    color: grey;
+}
+
+p.note {
+    color : #333333
+}
