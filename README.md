@@ -51,3 +51,4 @@ An AI assistant helped me put this portfolio together, including the inventory, 
 
 - Project 2: removed three photos with other people in them.
 - Project 1: removed the form service address.
+- Lab 8: added `alt="Cru logo"` to the logo (it was empty).
