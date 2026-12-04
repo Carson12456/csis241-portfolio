@@ -1,0 +1,15 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior: The script runs and prints Line status: RUNNING.
+What actually happened (Console): TypeError: Assignment to constant variable. Later logs never ran.
+Cause: lineStatus was declared with const, then assigned again ("STANDBY", then "RUNNING").
+Smallest fix: Changed const to let so the second assignment can set "RUNNING".
+Retest result: Console shows Line status: RUNNING and no error.
+
+BUG 2 — WRONG RESULT
+Expected behavior: Efficiency is 80% (48 rotors divided by the 60-per-minute target).
+What actually happened (Console): Efficiency: 125% after the crash was fixed.
+Cause: The formula divided targetPerMinute by actualPerMinute (60 / 48 * 100), which inverts the rate.
+Smallest fix: Swapped the operands to actualPerMinute / targetPerMinute * 100.
+Retest result: Console shows Output: 48 / 60 per minute and Efficiency: 80%.
